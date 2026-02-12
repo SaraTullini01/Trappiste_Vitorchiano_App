@@ -1,0 +1,10 @@
+* text=auto eol=lf
+* text=auto
+*.p12 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mov binary
+*.mp4 binary
